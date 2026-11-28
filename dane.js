@@ -1,6 +1,6 @@
-// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 20:51:10)
+// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 20:52:39)
 // DATA_VERSION zmienia się przy każdej publikacji z panelu — nie usuwaj tej linii.
-const DATA_VERSION = 1795895468356;
+const DATA_VERSION = 1795895557793;
 const DATA = {
   "karkonosze": {
     "name": "Karkonosze",
@@ -22939,37 +22939,31 @@ const DATA = {
             "photoCredit": "Zdjęcie własne"
           },
           {
+            "routeNote": "Czas, dystans i przewyższenie zależą od punktu startu. Jeśli brak dokładnych parametrów, wybierz wariant w mapie przed wyjściem.",
+            "sources": [
+              {
+                "name": "Gmina Stronie Śląskie",
+                "url": "https://stronie.pl/"
+              }
+            ],
             "name": "Jawornicka Kopa",
             "ele": 1056,
             "lat": 50.265,
             "lon": 16.9695,
             "desc": "Zalesiony wierzchołek w rejonie Czernicy i Orlika. Należy do mniej znanych bialskich tysiączników.",
             "why": "Dobry cel górskiej wędrówki i punkt pozwalający lepiej poznać główny grzbiet oraz charakter tego pasma.",
-            "curiosity": "",
             "tags": [
               "🥾 DLA PIECHURÓW"
             ],
             "difficulty": "zależna od wybranej trasy; sprawdź długość i przewyższenie przed wyjściem",
-            "family": "zależy od wybranej trasy, wieku dzieci i warunków",
-            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
-            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
             "parking": "Bielice – parking przy końcu wsi / leśniczówce, przed drogą leśną",
             "parkingLat": 50.2643,
             "parkingLon": 16.9967,
-            "walkTime": "",
-            "distance": "",
-            "photo": "",
-            "photoPage": "",
-            "photoCredit": "",
-            "photoLicense": "",
-            "routeNote": "Czas, dystans i przewyższenie zależą od punktu startu. Jeśli brak dokładnych parametrów, wybierz wariant w mapie przed wyjściem.",
-            "elevationGain": "",
-            "sources": [
-              {
-                "name": "Gmina Stronie Śląskie",
-                "url": "https://stronie.pl/"
-              }
-            ]
+            "family": "zależy od wybranej trasy, wieku dzieci i warunków",
+            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
+            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
+            "photo": "zdjecia/gory-bialskie/jawornicka-kopa-uedk.jpg",
+            "photoCredit": "Zdjęcie własne"
           },
           {
             "name": "Płoska",
