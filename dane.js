@@ -1,6 +1,6 @@
-// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 21:09:51)
+// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 21:12:38)
 // DATA_VERSION zmienia się przy każdej publikacji z panelu — nie usuwaj tej linii.
-const DATA_VERSION = 1795896588959;
+const DATA_VERSION = 1795896756780;
 const DATA = {
   "karkonosze": {
     "name": "Karkonosze",
@@ -23177,34 +23177,27 @@ const DATA = {
             "photoCredit": "Zdjęcie własne"
           },
           {
-            "name": "Dolina Białej Lądeckiej",
-            "lat": 50.258,
-            "lon": 17.008,
-            "desc": "Jedna z najbardziej charakterystycznych i dzikich dolin Ziemi Kłodzkiej. Górski potok, lasy i niewielki ruch turystyczny tworzą klimat odmienny od popularniejszych sudeckich kurortów.",
-            "why": "Jedno z miejsc, które warto uwzględnić przy pierwszym poznawaniu tego regionu.",
-            "curiosity": "",
-            "tags": [],
-            "difficulty": "zależna od wybranego dojścia; zwykle łatwa przy atrakcjach dostępnych z miejscowości",
-            "family": "zwykle tak, ale sprawdź długość dojścia i zasady konkretnego obiektu",
-            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
-            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
-            "parking": "Bielice – parking przy końcu wsi / leśniczówce, przed drogą leśną",
-            "parkingLat": 50.2643,
-            "parkingLon": 16.9967,
-            "walkTime": "",
-            "distance": "",
-            "photo": "",
-            "photoPage": "",
-            "photoCredit": "",
-            "photoLicense": "",
             "routeNote": "Czas, dystans i przewyższenie zależą od punktu startu. Jeśli brak dokładnych parametrów, wybierz wariant w mapie przed wyjściem.",
-            "elevationGain": "",
             "sources": [
               {
                 "name": "Gmina Stronie Śląskie",
                 "url": "https://stronie.pl/"
               }
-            ]
+            ],
+            "name": "Dolina Białej Lądeckiej",
+            "lat": 50.258,
+            "lon": 17.008,
+            "desc": "Jedna z najbardziej charakterystycznych i dzikich dolin Ziemi Kłodzkiej. Górski potok, lasy i niewielki ruch turystyczny tworzą klimat odmienny od popularniejszych sudeckich kurortów.",
+            "why": "Jedno z miejsc, które warto uwzględnić przy pierwszym poznawaniu tego regionu.",
+            "difficulty": "zależna od wybranego dojścia; zwykle łatwa przy atrakcjach dostępnych z miejscowości",
+            "parking": "Bielice – parking przy końcu wsi / leśniczówce, przed drogą leśną",
+            "parkingLat": 50.2643,
+            "parkingLon": 16.9967,
+            "family": "zwykle tak, ale sprawdź długość dojścia i zasady konkretnego obiektu",
+            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
+            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
+            "photo": "zdjecia/gory-bialskie/dolina-bialej-ladeckiej-k3fq.jpg",
+            "photoCredit": "Zdjęcie własne"
           },
           {
             "name": "Puszcza Śnieżnej Białki",
