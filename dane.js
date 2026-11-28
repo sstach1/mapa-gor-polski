@@ -1,6 +1,6 @@
-// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 20:43:51)
+// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 20:47:10)
 // DATA_VERSION zmienia się przy każdej publikacji z panelu — nie usuwaj tej linii.
-const DATA_VERSION = 1795895029502;
+const DATA_VERSION = 1795895229111;
 const DATA = {
   "karkonosze": {
     "name": "Karkonosze",
@@ -22801,37 +22801,31 @@ const DATA = {
             "photoCredit": "Zdjęcie własne"
           },
           {
+            "routeNote": "Czas, dystans i przewyższenie zależą od punktu startu. Jeśli brak dokładnych parametrów, wybierz wariant w mapie przed wyjściem.",
+            "sources": [
+              {
+                "name": "Gmina Stronie Śląskie",
+                "url": "https://stronie.pl/"
+              }
+            ],
             "name": "Brusek",
             "ele": 1116,
             "lat": 50.2387,
             "lon": 16.9817,
             "desc": "Jeden z najwyższych, zalesionych wierzchołków Gór Bialskich. Leży poza znakowanymi szlakami i zachowuje bardzo spokojny, leśny charakter.",
             "why": "Dobry cel górskiej wędrówki i punkt pozwalający lepiej poznać główny grzbiet oraz charakter tego pasma.",
-            "curiosity": "",
             "tags": [
               "🥾 DLA PIECHURÓW"
             ],
             "difficulty": "zależna od wybranej trasy; sprawdź długość i przewyższenie przed wyjściem",
-            "family": "zależy od wybranej trasy, wieku dzieci i warunków",
-            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
-            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
             "parking": "Bielice – parking przy końcu wsi / leśniczówce, przed drogą leśną",
             "parkingLat": 50.2643,
             "parkingLon": 16.9967,
-            "walkTime": "",
-            "distance": "",
-            "photo": "",
-            "photoPage": "",
-            "photoCredit": "",
-            "photoLicense": "",
-            "routeNote": "Czas, dystans i przewyższenie zależą od punktu startu. Jeśli brak dokładnych parametrów, wybierz wariant w mapie przed wyjściem.",
-            "elevationGain": "",
-            "sources": [
-              {
-                "name": "Gmina Stronie Śląskie",
-                "url": "https://stronie.pl/"
-              }
-            ]
+            "family": "zależy od wybranej trasy, wieku dzieci i warunków",
+            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
+            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
+            "photo": "zdjecia/gory-bialskie/brusek-nc5s.jpg",
+            "photoCredit": "Zdjęcie własne"
           },
           {
             "routeNote": "Czas, dystans i przewyższenie zależą od punktu startu. Jeśli brak dokładnych parametrów, wybierz wariant w mapie przed wyjściem.",
