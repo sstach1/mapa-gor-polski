@@ -1,6 +1,6 @@
-// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 20:59:27)
+// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 21:00:37)
 // DATA_VERSION zmienia się przy każdej publikacji z panelu — nie usuwaj tej linii.
-const DATA_VERSION = 1795895965929;
+const DATA_VERSION = 1795896035643;
 const DATA = {
   "karkonosze": {
     "name": "Karkonosze",
@@ -23093,38 +23093,32 @@ const DATA = {
             "photoCredit": "Zdjęcie własne"
           },
           {
+            "routeNote": "Czas, dystans i przewyższenie zależą od punktu startu. Jeśli brak dokładnych parametrów, wybierz wariant w mapie przed wyjściem.",
+            "sources": [
+              {
+                "name": "Gmina Stronie Śląskie",
+                "url": "https://stronie.pl/"
+              }
+            ],
             "name": "Punkt widokowy pod Rudawcem",
             "ele": 1100,
             "lat": 50.2449,
             "lon": 16.9878,
             "desc": "Niewielkie otwarcie widokowe około kilkudziesięciu metrów od zalesionego szczytu Rudawca. Przy dobrej pogodzie można zobaczyć m.in. Śnieżnik i Czernicę.",
             "why": "Miejsce warte odwiedzenia przede wszystkim dla panoramy i możliwości lepszego poznania układu okolicznych pasm.",
-            "curiosity": "",
             "tags": [
               "WIDOKI",
               "📸 FOTOGENICZNE"
             ],
             "difficulty": "zależna od wybranego wariantu i warunków terenowych",
-            "family": "zależy od wybranej trasy, wieku dzieci i warunków",
-            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
-            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
             "parking": "Bielice – parking przy końcu wsi / leśniczówce, przed drogą leśną",
             "parkingLat": 50.2643,
             "parkingLon": 16.9967,
-            "walkTime": "",
-            "distance": "",
-            "photo": "",
-            "photoPage": "",
-            "photoCredit": "",
-            "photoLicense": "",
-            "routeNote": "Czas, dystans i przewyższenie zależą od punktu startu. Jeśli brak dokładnych parametrów, wybierz wariant w mapie przed wyjściem.",
-            "elevationGain": "",
-            "sources": [
-              {
-                "name": "Gmina Stronie Śląskie",
-                "url": "https://stronie.pl/"
-              }
-            ]
+            "family": "zależy od wybranej trasy, wieku dzieci i warunków",
+            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
+            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
+            "photo": "zdjecia/gory-bialskie/punkt-widokowy-pod-rudawcem-4myk.jpg",
+            "photoCredit": "Zdjęcie własne"
           },
           {
             "name": "Dolina Białej Lądeckiej – panoramy grzbietów",
