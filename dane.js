@@ -1,6 +1,6 @@
-// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 21:05:02)
+// Baza danych mapy gór Polski – zapis z panelu edycji (28.11.2026, 21:07:06)
 // DATA_VERSION zmienia się przy każdej publikacji z panelu — nie usuwaj tej linii.
-const DATA_VERSION = 1795896299986;
+const DATA_VERSION = 1795896424256;
 const DATA = {
   "karkonosze": {
     "name": "Karkonosze",
@@ -23274,34 +23274,27 @@ const DATA = {
             ]
           },
           {
-            "name": "Chatka na Czernicy",
-            "lat": 50.272,
-            "lon": 16.964,
-            "desc": "Leśna chatka w rejonie Czernicy, znana wśród turystów przemierzających mniej uczęszczane szlaki Gór Bialskich. Podkreśla kameralny, niekomercyjny charakter pasma.",
-            "why": "Jedno z miejsc, które warto uwzględnić przy pierwszym poznawaniu tego regionu.",
-            "curiosity": "",
-            "tags": [],
-            "difficulty": "zależna od wybranego dojścia; zwykle łatwa przy atrakcjach dostępnych z miejscowości",
-            "family": "zwykle tak, ale sprawdź długość dojścia i zasady konkretnego obiektu",
-            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
-            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
-            "parking": "Bielice – parking przy końcu wsi / leśniczówce, przed drogą leśną",
-            "parkingLat": 50.2643,
-            "parkingLon": 16.9967,
-            "walkTime": "",
-            "distance": "",
-            "photo": "",
-            "photoPage": "",
-            "photoCredit": "",
-            "photoLicense": "",
             "routeNote": "Czas, dystans i przewyższenie zależą od punktu startu. Jeśli brak dokładnych parametrów, wybierz wariant w mapie przed wyjściem.",
-            "elevationGain": "",
             "sources": [
               {
                 "name": "Gmina Stronie Śląskie",
                 "url": "https://stronie.pl/"
               }
-            ]
+            ],
+            "name": "Chatka na Czernicy",
+            "lat": 50.272,
+            "lon": 16.964,
+            "desc": "Leśna chatka w rejonie Czernicy, znana wśród turystów przemierzających mniej uczęszczane szlaki Gór Bialskich. Podkreśla kameralny, niekomercyjny charakter pasma.",
+            "why": "Jedno z miejsc, które warto uwzględnić przy pierwszym poznawaniu tego regionu.",
+            "difficulty": "zależna od wybranego dojścia; zwykle łatwa przy atrakcjach dostępnych z miejscowości",
+            "parking": "Bielice – parking przy końcu wsi / leśniczówce, przed drogą leśną",
+            "parkingLat": 50.2643,
+            "parkingLon": 16.9967,
+            "family": "zwykle tak, ale sprawdź długość dojścia i zasady konkretnego obiektu",
+            "dog": "na szlakach poza obiektami zamkniętymi zwykle na smyczy; w rezerwatach i obiektach turystycznych sprawdź lokalny regulamin",
+            "fee": "sprawdź aktualnie przed wizytą; opłaty mogą dotyczyć parkingu, wstępu do obiektu lub lokalnej atrakcji",
+            "photo": "zdjecia/gory-bialskie/chatka-na-czernicy-cz3f.jpg",
+            "photoCredit": "Zdjęcie własne"
           },
           {
             "name": "Przełęcz Sucha",
